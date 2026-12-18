@@ -93,6 +93,13 @@ The C ↔ JS boundary is small and documented in full in
 `doomgeneric_Tick`) and one flat framebuffer, one byte per cell, values
 `0`–`4` matching GitHub's contribution levels.
 
+## License
+
+The code is GPL-2.0 (see [`LICENSE`](LICENSE)), as required by the bundled
+DoomGeneric engine. The bundled `doom1.wad` is id Software's shareware IWAD:
+it is **not** covered by the GPL and is redistributed under id Software's own
+shareware terms. See [`NOTICE`](NOTICE).
+
 ## Acknowledgments
 
 - [**DoomGeneric**](https://github.com/ozkl/doomgeneric) by ozkl — the

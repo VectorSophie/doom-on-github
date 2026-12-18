@@ -1,0 +1,22 @@
+Doom on GitHub
+==============
+
+The code in this repository, and the engine.js / engine.wasm built from it,
+is distributed under the GNU General Public License version 2 (see LICENSE).
+It is built on DoomGeneric (doomgeneric/, https://github.com/ozkl/doomgeneric),
+which is derived from Chocolate Doom and the Doom source code released by
+id Software; most of those source files are licensed "GPL version 2 or (at
+your option) any later version" as stated in their headers.
+
+doom1.wad
+---------
+
+doom1.wad is the Doom shareware IWAD, Copyright (C) id Software. It is NOT
+covered by the GPL or by any other license in this repository. It is
+redistributed under id Software's own shareware distribution terms, which
+apply to the unmodified shareware file only. The same file is embedded in
+engine.wasm (via Emscripten's --embed-file) and is therefore also shipped
+inside the browser extension.
+
+Doom is a trademark of id Software. This project is not affiliated with or
+endorsed by id Software.
