@@ -1,0 +1,5 @@
+# Exclude vendored and generated code from GitHub language statistics.
+doomgeneric/** linguist-vendored
+engine.js linguist-generated
+extension/src/doom/engine.js linguist-generated
+test/engine.js linguist-generated
